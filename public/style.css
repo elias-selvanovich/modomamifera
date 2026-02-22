@@ -1,0 +1,72 @@
+:root {
+  /* Colores extraídos del manual de marca */
+  --bg-color: #F0EBE1;
+  --text-color: #604B3D;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Bodoni Moda', serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem; /* Espacio entre el logo y el texto */
+  padding: 2rem;
+}
+
+.logo {
+  max-width: 90vw;
+  width: 500px; /* Ajustá este valor según qué tan grande lo quieras */
+  height: auto;
+}
+
+.coming-soon-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.proximamente-texto {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: lowercase; /* Para acompañar el tono de la marca */
+  margin: 0;
+}
+
+.linea-pulso {
+  width: 100%;
+  height: 1px;
+  background-color: var(--text-color);
+  border-radius: 2px;
+  /* Animación suave de 4 segundos, infinita */
+  animation: latido-maternal 4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Keyframes para el pulso gentil */
+@keyframes latido-maternal {
+  0% {
+    transform: scaleX(0.4);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleX(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scaleX(0.4);
+    opacity: 0.3;
+  }
+}
